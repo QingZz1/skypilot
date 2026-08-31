@@ -105,12 +105,11 @@ class Resources:
             False.
           spot_recovery: the spot recovery strategy to use for the managed
             spot to recover the cluster from preemption. Refer to
-            `recovery_strategy module <https://github.com/skypilot-org/skypilot/blob/master/sky/spot/recovery_strategy.py>`__ # pylint: disable=line-too-long
-            for more details.
+            `recovery_strategy module <https://github.com/skypilot-org/skypilot/blob/master/sky/spot/recovery_strategy.py>`__ for more details.
           region: the region to use.
           zone: the zone to use.
-          image_id: the image ID to use. If a str, must be a string
-            of the image id from the cloud, such as AWS:
+          image_id: the image ID to use. If a str, must be a string of the
+            image id from the cloud, such as AWS:
             ``'ami-1234567890abcdef0'``, GCP:
             ``'projects/my-project-id/global/images/my-image-name'``;
             Or, a image tag provided by SkyPilot, such as AWS:
