@@ -21,6 +21,7 @@ from sky.utils import resources_utils
 from sky.utils import schemas
 from sky.utils import tpu_utils
 from sky.utils import ux_utils
+from sky.utils import dag_utils
 
 logger = sky_logging.init_logger(__name__)
 
