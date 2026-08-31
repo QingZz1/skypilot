@@ -65,6 +65,7 @@ html_theme_options = {
     # 'show_toc_level': 2,
     'logo': {
         'image_dark': '_static/SkyPilot_wide_dark.svg',
+        'image_light': '_static/SkyPilot_wide_light.svg',
     },
     'repository_url': 'https://github.com/skypilot-org/skypilot',
     'use_repository_button': True,
